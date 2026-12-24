@@ -7,6 +7,14 @@
     "developerName": "HueTales",
     "localizedDescription": "Offline photo coloring book. Unsigned test build for LiveContainer.",
     "versions": [{
+      "version": "1.0.2",
+      "buildVersion": "3",
+      "date": "2026-12-24T00:00:00Z",
+      "localizedDescription": "Offline background removal, lighting correction, 3/6/12 color tracing, marker, watercolor and HSV palette.",
+      "downloadURL": "https://github.com/Ce1lo/HueTales-Updates/releases/download/v1.0.2/HueTales-unsigned.ipa",
+      "size": 6889660,
+      "sha256": "54f56a136b0710b464ada83e1a9a66849747575b8c859cbc1f7c30b1a34c9314"
+    }, {
       "version": "1.0.1",
       "buildVersion": "2",
       "date": "2026-12-23T00:00:00Z",
