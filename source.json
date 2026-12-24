@@ -7,6 +7,14 @@
     "developerName": "HueTales",
     "localizedDescription": "Offline photo coloring book. Unsigned test build for LiveContainer.",
     "versions": [{
+      "version": "1.0.3",
+      "buildVersion": "4",
+      "date": "2026-12-24T00:00:00Z",
+      "localizedDescription": "Photo: Apple Vision subject selection on iOS 17+ with offline fallback. Illustration: cleaner contours and fewer pinholes.",
+      "downloadURL": "https://github.com/Ce1lo/HueTales-Updates/releases/download/v1.0.3/HueTales-unsigned.ipa",
+      "size": 6913339,
+      "sha256": "56abf0e9f6e06402c26f84cc5c681f00fd38283a0b9bd2ec92b14818514fac76"
+    }, {
       "version": "1.0.2",
       "buildVersion": "3",
       "date": "2026-12-24T00:00:00Z",
